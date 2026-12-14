@@ -1,0 +1,82 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+html { scroll-behavior: smooth; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+body { @apply bg-void text-text; }
+.light body { @apply bg-light-bg text-light-text; }
+
+::selection { background: rgba(110, 91, 255, 0.35); color: #fff; }
+
+::-webkit-scrollbar { width: 10px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(255, 255, 255, 0.12); border-radius: 999px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(255, 255, 255, 0.2); }
+
+:focus-visible {
+  outline: 2px solid #35e6c8;
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(245, 246, 250, 0.08);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
+.light .glass {
+  background: rgba(255, 255, 255, 0.7);
+  border: 1px solid rgba(10, 12, 20, 0.08);
+}
+
+.aurora-bg { position: fixed; inset: 0; z-index: -10; background: #05060a; overflow: hidden; }
+.light .aurora-bg { background: #f7f7fb; }
+.aurora-bg::before {
+  content: "";
+  position: absolute;
+  inset: -20%;
+  background-image: theme("backgroundImage.aurora-radial");
+  animation: drift 22s ease-in-out infinite;
+}
+.light .aurora-bg::before { opacity: 0.5; }
+
+.text-gradient {
+  background: linear-gradient(90deg, #6e5bff 0%, #35e6c8 55%, #ff5ca8 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.section {
+  padding-top: clamp(4rem, 8vw, 7rem);
+  padding-bottom: clamp(4rem, 8vw, 7rem);
+}
+
+.section-inner {
+  width: 100%;
+  max-width: 1200px;
+  margin-inline: auto;
+  padding-inline: clamp(1.25rem, 5vw, 2.5rem);
+}
+
+.eyebrow { @apply font-mono text-xs tracking-[0.2em] uppercase text-aurora-cyan; }
+
+.caret {
+  display: inline-block;
+  width: 0.55ch;
+  background: #35e6c8;
+  animation: blink 1s step-end infinite;
+}
