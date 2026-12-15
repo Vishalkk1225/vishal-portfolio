@@ -22,7 +22,7 @@ export const profile = {
   photo: "/images/vishal-profile.jpg",
   resume: "/resume/Vishal_KK_Resume.pdf",
   summary:
-    "I'm a final-year AI & Data Science student who likes turning messy, real datasets into decisions someone can actually act on. Over two internships and half a dozen independent projects, I've worked across the stack a data analyst actually touches day to day: cleaning and profiling data, building and evaluating ML models, and packaging results into something a non-technical stakeholder can read in thirty seconds. I'm most interested in the point where a model's output has to survive contact with a business problem — fraud thresholds, lending risk, hiring fairness — where the interesting part isn't the algorithm, it's the judgment call around it.",
+    "Artificial Intelligence and Data Science graduate with knowledge of Python, machine learning, and data analytics. Experienced in academic AI projects, predictive modelling, and data analysis, with previous industry experience as a Junior Analyst at Objectways Technologies. Passionate about exploring emerging technologies and developing intelligent solutions to real-world problems.",
 };
 
 export const education = [
@@ -50,6 +50,17 @@ export const education = [
 ];
 
 export const experience = [
+   {
+    role: "Junior Analyst",
+    org: "Objectways Technologies",
+    location: "Coimbatore, India",
+    period: "Aug 2026 – Nov 2026",
+    points: [
+      "Demonstrated analytical thinking, problem-solving skills, and dedication while handling assigned responsibilities as a Junior Analyst.",
+      "Strengthened professional communication, teamwork, and collaboration skills while working with colleagues in a professional environment.",
+    ],
+    tags: ["Python", "Data Visualization", "Data Analytics", "Data Preprocessing"],
+  },
   {
     role: "Machine Learning Intern",
     org: "Synovers",
