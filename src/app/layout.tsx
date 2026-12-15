@@ -28,7 +28,7 @@ const mono = JetBrains_Mono({
   display: "swap",
 });
 
-const siteUrl = "https://vishalkk.dev";
+const siteUrl = "https://vishal-portfolio-ah2e.vercel.app";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
