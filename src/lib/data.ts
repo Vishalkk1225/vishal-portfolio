@@ -31,7 +31,7 @@ export const education = [
     institution: "Tamilnadu College of Engineering",
     location: "Coimbatore, India",
     period: "2022 – 2026",
-    detail: "CGPA: 7.7 / 10",
+    detail: "CGPA: 7.8 / 10",
   },
   {
     degree: "Class XII",
